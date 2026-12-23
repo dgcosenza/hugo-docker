@@ -17,4 +17,4 @@ services:
       - "127.0.0.1:1313:1313"
     environment:
       TZ: UTC
-    command: ["server", "--bind", "0.0.0.0", "--noBuildLock", "--buildDrafts"]
+    command: ["server", "--bind", "0.0.0.0", "--noBuildLock", "--renderToMemory", "--buildDrafts"]
