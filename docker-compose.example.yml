@@ -1,0 +1,20 @@
+services:
+  hugo:
+    image: dgcosenza/hugo:latest
+    container_name: hugo-dev
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /cache:uid=1000,gid=1000,size=128m
+      - /tmp:noexec,nosuid,size=32m
+    volumes:
+      - ./site:/src:ro
+    ports:
+      - "127.0.0.1:1313:1313"
+    environment:
+      TZ: UTC
+    command: ["server", "--bind", "0.0.0.0", "--buildDrafts"]
