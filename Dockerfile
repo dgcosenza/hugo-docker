@@ -97,7 +97,8 @@ COPY --from=os-base / /
 
 ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
     TZ=Etc/UTC \
-    HUGO_CACHEDIR=/cache
+    HUGO_CACHEDIR=/cache \
+    HUGO_RESOURCEDIR=/cache/resources
 
 WORKDIR /src
 EXPOSE 1313/tcp
