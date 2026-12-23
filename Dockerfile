@@ -108,7 +108,7 @@ HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
     CMD ["curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:1313/"]
 
 ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/hugo"]
-CMD ["server", "--bind", "0.0.0.0"]
+CMD ["server", "--bind", "0.0.0.0", "--noBuildLock"]
 
 LABEL org.opencontainers.image.title="Hugo (Debian 13)" \
       org.opencontainers.image.description="Hardened, rootless multi-arch Hugo static site generator (+withdeploy & Dart Sass) compiled from official Go source on Debian 13 (trixie-slim), maintained by Daniel G. Cosenza from FNX Labs." \

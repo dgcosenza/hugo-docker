@@ -137,7 +137,7 @@ See [`docker-compose.example.yml`](https://github.com/dgcosenza/hugo-docker/blob
 
 | Resource | Details | Purpose |
 | --- | --- | --- |
-| `1313/tcp` | Live dev server port | Default `hugo server --bind 0.0.0.0` listener |
+| `1313/tcp` | Live dev server port | Default `hugo server --bind 0.0.0.0 --noBuildLock` listener (works with `:ro` mounts) |
 | `/src` | `WORKDIR`, owner `hugo:hugo` (`1000:1000`) | Mount point for your Hugo site source |
 | `/cache` | `HUGO_CACHEDIR`, owner `hugo:hugo` (`1000:1000`) | Hugo build & module cache (ideal as `tmpfs` under `--read-only`) |
 | `TZ` | Default `Etc/UTC` | Timezone used for post dates and build timestamps |
