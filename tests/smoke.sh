@@ -39,9 +39,10 @@ docker run --rm \
 
     cat > hugo.toml <<EOF
 baseURL = "https://example.invalid/"
-languageCode = "en-us"
+locale = "en-us"
 title = "FNX Hugo Smoke"
 enableGitInfo = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 EOF
 
     mkdir -p content assets/scss layouts
@@ -88,8 +89,9 @@ echo "== 2. Verify live Hugo server + Docker HEALTHCHECK under --read-only --cap
 mkdir -p "$SITE_DIR/content" "$SITE_DIR/assets/scss" "$SITE_DIR/layouts"
 cat > "$SITE_DIR/hugo.toml" <<'EOF'
 baseURL = "http://localhost:1313/"
-languageCode = "en-us"
+locale = "en-us"
 title = "FNX Hugo Server Smoke"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 EOF
 cat > "$SITE_DIR/content/_index.md" <<'EOF'
 ---
