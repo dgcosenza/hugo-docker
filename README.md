@@ -57,7 +57,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | --- | --- |
 | Hugo | `0.173.0 (+withdeploy)` |
 | Dart Sass | `2.3.0` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
+| Last verified build (UTC) | `2026-12-23` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+19 more in CI artifacts).
 <!-- versions:end -->
 
 ---
