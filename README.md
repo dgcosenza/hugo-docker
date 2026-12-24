@@ -61,10 +61,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
-| Last verified build (UTC) | `2026-12-23` |
-| Published multi-arch digest | `dgcosenza/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
-| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:fb122a5bf2920d5d6f2941fd03d92289fc5c6180d6d57a89940bfabe3cacf5ca` |
+| Last verified build (UTC) | `2026-12-24` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
 
