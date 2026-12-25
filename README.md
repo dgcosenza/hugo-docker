@@ -56,17 +56,24 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Hugo | `0.173.0 (+withdeploy)` |
+| Hugo | `0.173.1 (+withdeploy)` |
 | Dart Sass | `2.3.0` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
-| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:fff913d8051413389bf4aaf8723a3a854c4ff38cfb357b703d339f5d95c151fa` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:ccb9558e4d8f8048be363b593f1cbce91d42d2da6893333ae6801c343677c708` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:ccb9558e4d8f8048be363b593f1cbce91d42d2da6893333ae6801c343677c708` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:ccb9558e4d8f8048be363b593f1cbce91d42d2da6893333ae6801c343677c708` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
+
+**Recent upstream changes:**
+- There's some important security fixes in this release, especially if you run with untrusted theme(s). The security researchers don't seem to allow their AI agents any Christmas...
+- hugolib: Fix change detection of aggregated dates on rebuilds 6db7f67a @bep #15816
+- segments: Fix OR between multiple include/exclude filters 8fe32d24 @bep #15832
+- tpl: Block access to reflect types in templates a6f3876f @bep
+- config: Block themes from setting restricted config options 635f9282 @bep
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+19 more in CI artifacts).
 <!-- versions:end -->

@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/hugo` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.173.1] - 2026-12-25
+
+### Automated Daily Build
+- Verified components: Hugo `0.173.1 (+withdeploy)`, Dart Sass `2.3.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - There's some important security fixes in this release, especially if you run with untrusted theme(s). The security researchers don't seem to allow their AI agents any Christmas...
+  - hugolib: Fix change detection of aggregated dates on rebuilds 6db7f67a @bep #15816
+  - segments: Fix OR between multiple include/exclude filters 8fe32d24 @bep #15832
+  - tpl: Block access to reflect types in templates a6f3876f @bep
+  - config: Block themes from setting restricted config options 635f9282 @bep
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (29 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/hugo@sha256:ccb9558e4d8f8048be363b593f1cbce91d42d2da6893333ae6801c343677c708` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.173.0] - 2026-12-24
 
 ### Automated Daily Build
