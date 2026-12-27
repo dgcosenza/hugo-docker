@@ -4,15 +4,19 @@ All notable changes to `dgcosenza/hugo` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
-## [0.173.1] - 2026-12-27
+## [0.173.2] - 2026-12-27
 
 ### Automated Daily Build
-- Verified components: Hugo `0.173.1 (+withdeploy)`, Dart Sass `2.3.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Verified components: Hugo `0.173.2 (+withdeploy)`, Dart Sass `2.3.0`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
-- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Upstream changes:
+  - search: Fix non-deterministic index output with multiple custom fields 3cce39c5 @bep #15811
+  - search: Fix unaccented queries, phrase positions and variation selectors 8697de31 @bep
+  - search: Fix single character CJK queries 065dce10 @bep
+  - search: Don't match quoted phrases across fields 3a39563f @bep #15830
+  - search: Ignore soft hyphens and zero-width joiners 5e2a4591 @bep #15810
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (29 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/hugo@sha256:65fd59c179f2eb90e4879e2ced88ad34fc0bb144c3f8cc055ffddf8842720d1c` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/hugo@sha256:7edf322582fbddd688a35e1ef44a90a2615c97f3d9777be39bf87402464d27f8` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ## [0.173.1] - 2026-12-26
 
 ### Automated Daily Build
