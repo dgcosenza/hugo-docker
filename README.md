@@ -61,19 +61,12 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
-| Last verified build (UTC) | `2026-12-27` |
-| Published multi-arch digest | `dgcosenza/hugo@sha256:7edf322582fbddd688a35e1ef44a90a2615c97f3d9777be39bf87402464d27f8` |
-| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:7edf322582fbddd688a35e1ef44a90a2615c97f3d9777be39bf87402464d27f8` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:7edf322582fbddd688a35e1ef44a90a2615c97f3d9777be39bf87402464d27f8` |
+| Last verified build (UTC) | `2026-12-28` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:f8de899f6a03fb6847ae2e34ad5826be482ea58e5b26e55e285aeeed88fa2945` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:f8de899f6a03fb6847ae2e34ad5826be482ea58e5b26e55e285aeeed88fa2945` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:f8de899f6a03fb6847ae2e34ad5826be482ea58e5b26e55e285aeeed88fa2945` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
-
-**Recent upstream changes:**
-- search: Fix non-deterministic index output with multiple custom fields 3cce39c5 @bep #15811
-- search: Fix unaccented queries, phrase positions and variation selectors 8697de31 @bep
-- search: Fix single character CJK queries 065dce10 @bep
-- search: Don't match quoted phrases across fields 3a39563f @bep #15830
-- search: Ignore soft hyphens and zero-width joiners 5e2a4591 @bep #15810
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+19 more in CI artifacts).
 <!-- versions:end -->
