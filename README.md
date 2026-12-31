@@ -61,14 +61,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/hugo@sha256:2477cb06f97f497b3b51baf10d5eddc481b8bfd9bf93dbc35660c85130b8ef7e` |
-| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:2477cb06f97f497b3b51baf10d5eddc481b8bfd9bf93dbc35660c85130b8ef7e` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:2477cb06f97f497b3b51baf10d5eddc481b8bfd9bf93dbc35660c85130b8ef7e` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (29 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+19 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+20 more in CI artifacts).
 <!-- versions:end -->
 
 ---
