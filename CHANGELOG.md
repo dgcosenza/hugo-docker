@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/hugo` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.174.0] - 2027-01-01
+
+### Automated Daily Build
+- Verified components: Hugo `0.174.0 (+withdeploy)`, Dart Sass `2.3.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - This release replaces the library Hugo uses to decode maps into structs, which fixes a class of subtle configuration bugs and makes [content adapters](https://gohugo.io/content-...
+  - Hugo has used [mapstructure](https://github.com/mitchellh/mapstructure), now archived, to decode configuration, front matter and content adapter pages. We have replaced it with...
+  - **Performance:** You will mostly notice this in big sites built with [content adapters](https://gohugo.io/content-management/content-adapters/), where every page and resource is...
+  - **Correctness:** Decoding no longer modifies its input or Hugo's shared defaults. This and related work fixed several bugs, e.g.:
+  - `markup.asciidocExt.attributes` set for one language ended up in all of them.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.173.2] - 2026-12-31
 
 ### Automated Daily Build

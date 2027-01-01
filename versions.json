@@ -3,30 +3,30 @@
   "upstream_name": "gohugoio/hugo",
   "upstream_license": "Apache-2.0",
   "packaging_license": "MIT",
-  "upstream_version": "0.173.2",
-  "changelog_version": "0.173.2",
+  "upstream_version": "0.174.0",
+  "changelog_version": "0.174.0",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "103.1",
-    "arm64": "101.0"
+    "amd64": "103.3",
+    "arm64": "101.1"
   },
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Hugo": "0.173.2 (+withdeploy)",
+    "Hugo": "0.174.0 (+withdeploy)",
     "Dart Sass": "2.3.0",
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-31",
-  "built_at_utc": "2026-12-31T03:49:43Z",
-  "image_digest": "dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af",
-  "ghcr_digest": "ghcr.io/dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af",
+  "build_date": "2027-01-01",
+  "built_at_utc": "2027-01-01T03:57:14Z",
+  "image_digest": "dgcosenza/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c",
+  "ghcr_digest": "ghcr.io/dgcosenza/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",

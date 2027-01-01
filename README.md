@@ -56,17 +56,24 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Hugo | `0.173.2 (+withdeploy)` |
+| Hugo | `0.174.0 (+withdeploy)` |
 | Dart Sass | `2.3.0` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 103.1 MB, arm64: 101.0 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
-| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:3f8bfdec8b748ecaeef382aa2cfa7b5e4077181e0e8bfad79cca2c5dd7eaf8af` |
+| Compressed size (per arch) | `amd64: 103.3 MB, arm64: 101.1 MB` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c` |
+| GHCR mirror | `ghcr.io/dgcosenza/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/hugo@sha256:ee35a71bb44b98f1a09417a225339e846a48ca3573ca9b77b149654fdce3e61c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (30 upstream-unfixed) |
+
+**Recent upstream changes:**
+- This release replaces the library Hugo uses to decode maps into structs, which fixes a class of subtle configuration bugs and makes [content adapters](https://gohugo.io/content-...
+- Hugo has used [mapstructure](https://github.com/mitchellh/mapstructure), now archived, to decode configuration, front matter and content adapter pages. We have replaced it with...
+- **Performance:** You will mostly notice this in big sites built with [content adapters](https://gohugo.io/content-management/content-adapters/), where every page and resource is...
+- **Correctness:** Decoding no longer modifies its input or Hugo's shared defaults. This and related work fixed several bugs, e.g.:
+- `markup.asciidocExt.attributes` set for one language ended up in all of them.
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-105437`, `CVE-2026-111760`, `CVE-2026-113351`, `CVE-2026-114466`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374` (+20 more in CI artifacts).
 <!-- versions:end -->
