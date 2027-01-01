@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Hugo](https://gohugo.io/) (`+withdeploy`) with SHA-256-verified **Dart Sass** and **Git** — providing full modern Hugo Extended-equivalent capabilities (WebP/AVIF image processing, `esbuild` JS/TS bundling, Sass/SCSS via Dart Sass, built-in client-side search, Hugo Modules, `enableGitInfo`, and `hugo deploy`). Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (DevOps, Git & Tooling):** Ultra-fast static website generator (Hugo Extended with Dart Sass and deploy support) for compiling Markdown sites, blogs, and docs in CI or local builds.
+
+A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Hugo](https://gohugo.io/) (`+withdeploy`) with SHA-256-verified **Dart Sass** and **Git** - providing full modern Hugo Extended-equivalent capabilities (WebP/AVIF image processing, `esbuild` JS/TS bundling, Sass/SCSS via Dart Sass, built-in client-side search, Hugo Modules, `enableGitInfo`, and `hugo deploy`). Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/hugo`](https://hub.docker.com/r/dgcosenza/hugo)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/hugo`](https://github.com/dgcosenza/hugo-docker/pkgs/container/hugo) (identical signed multi-arch digest)
@@ -43,7 +45,7 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 
 ## Overview
 
-`dgcosenza/hugo` compiles official tagged releases of Hugo from source with the latest patched Go toolchain (`CGO_ENABLED=0`, `-tags withdeploy`) for `linux/amd64` and `linux/arm64`. Starting in Hugo `v0.170.0`, upstream unified the former *Extended* edition into the single pure-Go binary (with WebP/AVIF via WASM and `esbuild` built in) and standardized on **Dart Sass** for `css.Sass` / `resources.ToCSS` — bundled and SHA-256-verified in this image so Sass/SCSS works out of the box:
+`dgcosenza/hugo` compiles official tagged releases of Hugo from source with the latest patched Go toolchain (`CGO_ENABLED=0`, `-tags withdeploy`) for `linux/amd64` and `linux/arm64`. Starting in Hugo `v0.170.0`, upstream unified the former *Extended* edition into the single pure-Go binary (with WebP/AVIF via WASM and `esbuild` built in) and standardized on **Dart Sass** for `css.Sass` / `resources.ToCSS` - bundled and SHA-256-verified in this image so Sass/SCSS works out of the box:
 
 - **Rootless & read-only rootfs ready:** Runs as `USER hugo` (`1000:1000`) under `tini`, verified with `--read-only --cap-drop ALL --security-opt no-new-privileges:true`.
 - **Full asset & git pipeline:** Includes `hugo` (`+withdeploy`), `sass` / `dart-sass` (official standalone glibc release), `git` (pre-configured with `safe.directory=*` and `core.quotepath=false` for Hugo Modules & `enableGitInfo`), `ca-certificates`, and `tzdata`.
@@ -91,7 +93,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/hugo`), **GHCR
 | `<version>` (e.g. `0.173.0`) | Moving | Latest Debian 13 rebuild of that Hugo release. |
 | `latest` | Moving | Latest verified Hugo build. |
 
-**Retention policy:** Floating tags (`latest`) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating tags (`latest`) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -216,5 +218,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/hugo-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream applications:** Hugo (`Apache-2.0`) and Dart Sass (`MIT`) — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/hugo-docker/blob/main/THIRD-PARTY-NOTICES.md) and [Hugo upstream license](https://github.com/gohugoio/hugo/blob/master/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/hugo-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream applications:** Hugo (`Apache-2.0`) and Dart Sass (`MIT`) - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/hugo-docker/blob/main/THIRD-PARTY-NOTICES.md) and [Hugo upstream license](https://github.com/gohugoio/hugo/blob/master/LICENSE).
