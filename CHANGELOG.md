@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/hugo` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [0.174.0] - 2027-01-02
+
+### Automated Daily Build
+- Verified components: Hugo `0.174.0 (+withdeploy)`, Dart Sass `2.3.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/hugo@sha256:0335c4642e6b36bb623cfd4954439884fc080a706b1d25af9faad9f7cd679e19` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [0.174.0] - 2027-01-01
 
 ### Automated Daily Build
